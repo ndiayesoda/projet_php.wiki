@@ -1,8 +1,5 @@
 # Home
-## Description:
-Ce projet porte sur la mise en oeuvre d'un site e-learning dont le but est de faciliter l'apprentissage en ligne.
-Dans un premier les étudiants doivent créer des comptes pour accéder à ce site.
-Dans un second ce plate forme va leurs rappeler le règle ,de leurs parler de la scolarité,de les guider sur les orientations,mettre en disposition la bibliothèque...   
+Ce projet porte sur le développement d'un site d'apprentissage sur on va expliquer les orientations aux nouveaux bacheliers ,mettre en disposition une bibliothèque,de parler de scolarité .Dehors de cela les différentes universitaire peuvent utiliser ce plate-forme qui va permet leurs étudiants d'apprendre en ligne en créant un compte.Il y a les professeurs qui dispensent les cours et aussi l’administration qui peut faire la gestion des étudiants et professeurs .
 
  ## Les fonctionnaliées
 ### L'administration c'est lui qui fait la gestion des étudiants ainsi que celle des professeurs
