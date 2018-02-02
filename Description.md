@@ -1,4 +1,5 @@
-Dans ce site on aura trois utilisateurs principales que sont:
-# L'administration qui va faire la gestion des étudiants et des professeurs.
-# Les projet qui vont dispenser des cours (faire des TD ,TP ...)
-# Les étudiants qui peuvent aussi suivre des cours ,faire des examens ... 
+Ce projet porte sur la mise en oeuvre d'un site e-learning dont le but est de faciliter l'apprentissage en ligne.
+Dans un premier les étudiants doivent créer des comptes pour accéder à ce site.
+Dans un second ce plate forme va leurs rappeler le règle ,de leurs parler de la scolarité,de les guider sur les orientations,mettre en disposition la bibliothèque...   
+
+ 
